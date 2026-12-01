@@ -1,7 +1,7 @@
 # Runtime-only image. Build context must be a pre-published app folder
 # (e.g. ./.publish/web from: dotnet publish … -o ./.publish/web).
 # Do not restore/build/publish inside this image — build once on the host/CI.
-FROM mcr.microsoft.com/dotnet/aspnet:10.0
+FROM mcr.microsoft.com/dotnet/aspnet:11.0
 
 WORKDIR /app
 
